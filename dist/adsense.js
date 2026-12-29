@@ -30,8 +30,8 @@
       ad.style.display = 'block';
       ad.dataset.adClient = cfg.client;
       ad.dataset.adSlot = cfg.slot;
-      ad.dataset.adFormat = 'horizontal';
-      ad.dataset.fullWidthResponsive = 'false';
+      ad.dataset.adFormat = 'auto';
+      ad.dataset.fullWidthResponsive = 'true';
       const fallback = () => {
         observer.disconnect();
         banner.classList.remove('filled');
