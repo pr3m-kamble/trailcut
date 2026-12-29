@@ -1,0 +1,20 @@
+body:has(#promotion[open]){overflow:hidden}
+#promotion{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:none;border-radius:0;background:linear-gradient(100deg,#050d0efc,#081018bc),url(./promo-bg.jpg) center 60%/cover;color:#f7faf6}
+#promotion[open]{display:flex;flex-direction:column;align-items:center}
+.promo-bar{display:flex;align-items:center;justify-content:space-between;padding:18px 4vw;width:100%;font-size:14px;color:#d0d6d1}
+#skipPromo{display:flex;align-items:center;gap:10px;border:1px solid #fff5;border-radius:30px;padding:9px 18px;background:#121b1cee;font-weight:600}
+#skipPromo:hover{border-color:#fff}
+.promo-body{display:flex;align-items:center;justify-content:center;margin:auto;gap:clamp(25px,7vw,115px);padding:20px 6vw 60px;max-width:1200px}
+.promo-info{max-width:470px}
+#promotion h2{font-size:clamp(42px,5.8vw,85px);line-height:1.01;letter-spacing:-.055em;margin:24px 0}
+#promotion p{font-size:18px;max-width:365px;color:#c6d2d2}
+#promotion .eyebrow{color:#b5f36d}
+#spot{width:min(35vw,38vh,375px);aspect-ratio:9/16;object-fit:cover;border-radius:22px;box-shadow:0 22px 70px #0008;outline:1px solid #ffffff49;background:#152021 url(./travel-poster.jpg) center/cover}
+#watchTrack{width:min(100%,350px);height:6px;background:#ffffff47;border-radius:12px;overflow:hidden;margin-top:22px}
+#watchFill{display:block;width:0;height:100%;background:var(--accent)}
+#watchText{font-size:15px;margin-top:10px;color:#d6e1db}
+.promo-banner{display:flex;gap:22px;align-items:center;justify-content:space-between;padding:15px 24px;max-width:1000px;width:calc(100% - 32px);margin:22px auto 0;border-radius:12px;background:linear-gradient(90deg,#0e2630e8,#162422b0),url(./promo-bg.jpg) center 65%/cover;border:1px solid #9acca944}
+.promo-banner small{display:block;color:#ced7d8;font-size:12px;margin-bottom:4px}
+.promo-banner b{font-size:17px}.promo-banner button{flex-shrink:0;background:#111b1bbb;border-color:#ffffff66}
+#belowPromo{margin-top:38px;background-position:center 28%}
+@media(max-width:690px){.promo-body{flex-direction:column-reverse;text-align:center;padding:8px 18px 24px;gap:16px}.promo-bar{padding:12px 16px;font-size:12px}#spot{width:min(53vw,23vh)}#promotion h2{font-size:clamp(30px,8vw,44px);margin:9px auto}#promotion p{font-size:15px;line-height:1.35;margin:10px auto}#watchTrack{margin:14px auto 0}.promo-banner{padding:12px;gap:10px}.promo-banner b{font-size:14px}.promo-banner button{font-size:13px;padding:8px}.promo-info{max-width:360px}}

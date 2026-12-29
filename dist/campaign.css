@@ -1,0 +1,47 @@
+.page-wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1792px;margin:0 auto;align-items:start}
+.editor-shell{min-width:0}
+.placement{display:grid;justify-items:center;align-content:start;position:relative;max-width:100%;margin:auto;isolation:isolate}
+.placement small{font:500 11px/21px system-ui;letter-spacing:1.15px;color:#a2adad;text-transform:uppercase}
+.creative{display:flex;position:relative;isolation:isolate;overflow:hidden;align-items:center;justify-content:space-between;width:100%;background-color:#161f23;background-image:linear-gradient(90deg,#0a1118e3,transparent 48%,#080d15d9),url(./road.jpg);background-size:cover;background-position:center 61%;color:white;text-shadow:0 1px 10px #100b0a;font-size:16px;padding:0 32px;border-radius:3px}
+.creative:focus-visible{outline:2px solid var(--accent)}
+.creative:hover .campaign-action{background:white;color:#111;text-shadow:none}
+.wordmark{font-size:32px;letter-spacing:-.065em;font-weight:850;line-height:1}
+.wordmark span{color:var(--accent)}
+.campaign-title{font-weight:680;line-height:1.04;letter-spacing:-.052em;font-size:30px}
+.campaign-action{padding:8px 14px;border-radius:24px;border:1px solid #fff9;background:#10121355;font-weight:620;font-size:13px;transition:background .2s}
+.wide{width:min(100% - 36px,970px);margin:9px auto 0;grid-template-columns:100%}
+.wide .creative{height:100px;background-position:50% 61%}
+.wide .campaign-title{margin-left:auto;margin-right:24px}
+.rail{display:none;grid-template-columns:100%;width:100%;position:sticky;top:0;align-self:start;margin:0;max-height:100vh}
+.rail .creative,.rectangle .creative{flex-direction:column;background-image:linear-gradient(180deg,#060e19be,transparent 44%,#0a0d16ea 100%),url(./road.jpg);padding:34px 10px;gap:17px}
+.rail .creative{height:clamp(560px,calc(100dvh - 36px),820px);background-position:50% 56%}
+.rail .wordmark{font-size:clamp(23px,1.95vw,31px)}
+.rail .campaign-title{margin-top:auto;font-size:clamp(22px,1.9vw,30px);text-wrap:balance}
+.rectangle{width:min(100%,300px);grid-template-columns:100%}
+.rectangle .creative{aspect-ratio:6/5;padding:19px;gap:10px;background-position:center 59%}
+.rectangle .campaign-title{margin-top:auto;font-size:25px}
+.rectangle .wordmark{font-size:26px}
+.rectangle .campaign-action{padding:6px 15px}
+.inline{margin:34px auto 20px}
+.inline .creative{background-image:linear-gradient(#08152091,transparent 33%,#051318e8),url(./lake.jpg);background-position:center}
+.inventory{position:absolute;visibility:hidden;top:21px;max-width:100%;overflow:hidden}
+.placement.filled .inventory{position:static;visibility:visible}
+.placement.filled .creative{display:none}
+@media(min-width:1180px){
+ .page-wrap{--rail:clamp(120px,9.15vw,160px);grid-template-columns:var(--rail) minmax(0,1fr) var(--rail);padding:0 8px}
+ .west{grid-column:1;grid-row:1}.east{grid-column:3;grid-row:1}.editor-shell{grid-column:2;grid-row:1}
+ .rail{display:grid}
+ .editor-shell main{padding:25px clamp(16px,1.7vw,32px)}
+ .editor-shell header{padding:16px clamp(16px,1.7vw,32px)}
+ .studio{grid-template-columns:minmax(225px,1fr) minmax(300px,1.47fr) minmax(240px,1fr);gap:14px}
+ .wide{width:min(calc(100% - 48px),970px)}
+}
+@media(min-width:851px) and (max-width:1179px){.editor-shell{max-width:100%}.studio{grid-template-columns:minmax(220px,1fr) minmax(280px,1.36fr) minmax(220px,1fr)}}
+@media(max-width:850px){.right .export-panel{grid-column:1/-1}.wide .creative{padding:0 18px}.wide .campaign-title{font-size:23px;margin-right:12px}.wide .wordmark{font-size:24px}}
+@media(max-width:600px){.wide{width:min(100% - 24px,400px)}.wide .creative{height:92px;padding:0 14px}.wide .campaign-title{font-size:21px;margin:0;width:115px;text-wrap:balance}.wide .campaign-action{display:none}.sidebar{order:3}.inline{display:none}.right .export-panel{grid-column:auto}}
+
+#inventory-leader {width:100%}
+.leader.filled #inventory-leader {overflow:visible; min-height:90px}
+#adChoice {max-width:720px; margin:12px auto; padding:14px 18px; font:14px/1.5 system-ui; color:#eee; background:#182327; border-radius:12px}
+#adChoice button {background:#304247; color:white; padding:10px 15px; margin:10px 8px 0 0; border-radius:8px}
+#adChoice a,#privacyDialog a {color:#89e4c4}
